@@ -1,3 +1,5 @@
+
+
 # 1. What is File Transfer?
 
 الـ File Transfer معناه نقل الملفات من جهاز لجهاز تاني عبر الشبكة.
@@ -260,3 +262,4 @@ echo "saber" >> file.txt
 - Bash بيوفر `echo` وRedirection لإنشاء الملفات وإضافة النصوص إليها.
     
 - FTP التقليدي غير مشفر، وSFTP بديل أكثر أمانًا.
+
